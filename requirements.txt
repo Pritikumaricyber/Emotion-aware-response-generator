@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+torch
+torchvision
+torchaudio
+transformers
+streamlit
+groq
+python-dotenv
